@@ -1,1 +1,1 @@
-Modello di dominio, eventualmente commentato.
+![Modello di dominio](https://imgur.com/ncsDLcq.jpg)
