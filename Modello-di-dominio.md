@@ -1,1 +1,1 @@
-![Modello di dominio](https://imgur.com/ncsDLcq.jpg)
+![Modello di dominio](https://i.imgur.com/sAVhd5c.jpg)
