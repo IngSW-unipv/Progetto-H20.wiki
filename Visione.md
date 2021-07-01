@@ -1,6 +1,6 @@
 **Visione**
 
-L’obiettivo del progetto CarSharing è di mettere in contatto viaggiatori con necessità simmetriche: gli autisti possono pubblicare dei viaggi con certe caratteristiche, e dei passeggeri ci si possono aggiungere, entrambi ammortizzando così i costi di un trasporto altrimenti individuale e riducendo i veicoli in circolazione.
+L’obiettivo del progetto CarSharing è di mettere in contatto viaggiatori con necessità simmetriche: gli autisti possono pubblicare dei viaggi con certe caratteristiche, e dei passeggeri ci si possono aggiungere, entrambi ammortizzando così i costi di un trasporto individuale e riducendo i veicoli in circolazione.
 
 Il progetto sarà realizzato come applicazione web, e permetterà agli utenti di:
 * registrarsi sulla piattaforma come passeggero, autista o entrambi;
