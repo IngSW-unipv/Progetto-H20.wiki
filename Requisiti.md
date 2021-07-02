@@ -6,9 +6,11 @@ Requisiti utente
  * Pubblicazione dei nuovi viaggi per gli Autisti (specificando inizio e fine del percorso, la data del viaggio e numero di passeggeri che possono               aggiungersi);
  * Ricerca dei viaggi che rispettano certi criteri (come punto iniziale finale, data e ora);
  * Prenotazione per i Passeggeri di un viaggio;
+ * Possibilità per i Passegeri di salire anche a metà viaggio(viene indicato il punto di incontro);
  * Possibilità di cancellarsi da un viaggio prenotato per i Passeggeri;
  * Possibilità di cancellare un viaggio per gli Autisti;
- * Effettuare un pagamento per l’Autista a conclusione del viaggio.
+ * Effettuare un pagamento per l’Autista a conclusione del viaggio;
+ * Possibilità di confermare l'avvenuto pagamento per l'Autista;
 
 Requisiti di sistema
 * I viaggi restituiti da una ricerca saranno selezionati tra tutti i viaggi disponibili minimizzando le distanze che l’eventuale Passeggero dovrebbe percorrere per arrivare alla posizione di partenza del Viaggio e la posizione che, una volta concluso il viaggio, dovrebbe raggiungere per concludere il suo percorso;
