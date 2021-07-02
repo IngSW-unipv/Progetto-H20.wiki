@@ -38,14 +38,11 @@ Se le credenziali inserite non sono autenticate dal sistema, all’Utente viene 
   **Scenari alternativi:**
   * Se non sono stati trovati Viaggi che rispettano i criteri selezionati, o se Utente cambia idea sui parametri di ricerca, li può modificare senza doversi spostare all’interno dell’applicazione.
   * Utente può visualizzare dettagli relativi all’Autista che propone un certo Viaggio dalla schermata di selezione, senza doversi sposare all’interno della applicazione.
-  * Se Utente che ha selezionato il viaggio non è autenticato, al momento della selezione del Viaggio gli viene chiesto di accedere per poter proseguire con la prenotazione.
 
 * **Cs6 - Prenotazione del Viaggio:**
 
   **Scenario di successo principale:** Utente autenticato come Passeggero, dopo aver selezionato un Viaggio, procede alla prenotazione. Il Sistema ne informa gli Utenti coinvolti, e aggiunge al loro storico viaggi una nuova voce. 
-
-  **Scenari alternativi:**
-Passeggero lascia un recapito telefonico o altre informazioni di contatto per interloquire direttamente con Autista. 
+ 
 
 * **Cs7 - Cancellazione del Viaggio:**
 
