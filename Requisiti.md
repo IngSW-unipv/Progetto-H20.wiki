@@ -37,6 +37,7 @@ Requisiti organizzativi
 * Il Progetto farà uso di Tomcat come server, database SQL per la memorizzazione dei dati e uso di Framework quali Spring Boot con relativi estensioni per la progettazione e gestione di una Web App;
 * il Progetto farà uso di un database SQL per memorizzare i dati, gestito con il Framework Hybernate;
 * La pagina web sarà usabile contemporaneamente da più utenti attraverso l’uso del Browser;
+* Verra usata la funzione di hashing Bcrypt per la cifratura della password;
 
 Requisiti di dominio
 * Verrà usato il Sistema Metrico Internazionale, con volume di bagagliaio espressi in Litri, distanze in Chilometri e Metri
