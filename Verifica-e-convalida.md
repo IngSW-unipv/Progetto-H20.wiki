@@ -8,3 +8,4 @@ I casi di test sono concentrati sulla classe PrenotazioneService, in particolare
 
 **RecensioneService:**
 * Verifica di corretta recensione a seguito di una prenotazione conclusa
+
