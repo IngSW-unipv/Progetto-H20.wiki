@@ -1,1 +1,0 @@
-Verifica e convalida
