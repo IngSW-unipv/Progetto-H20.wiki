@@ -1,5 +1,5 @@
 I casi di test sono concentrati sulla classe PrenotazioneService
-In particolare ci siamo concentrati sui seguenti metodi:
+ In particolare ci siamo concentrati sui seguenti metodi:
 
 **Funzione CancellaPrenotazioneService:**
 * Verifica di corretta cancellazione di una prenotazione
