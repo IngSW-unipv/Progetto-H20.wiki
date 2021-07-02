@@ -5,7 +5,7 @@ Requisiti utente
  * Modifica dei propri dati personali per gli utenti registrati;
  * Pubblicazione dei nuovi viaggi per gli Autisti (specificando inizio e fine del percorso, la data del viaggio e numero di passeggeri che possono               aggiungersi);
  * Ricerca dei viaggi che rispettano certi criteri (come punto iniziale finale, data e ora);
- * Prenotazione per i Passeggeri di un viaggio;
+ * Prenotazione per i Passeggeri di un viaggio anche per piu posti;
  * Possibilità per i Passegeri di salire anche a metà viaggio(viene indicato il punto di incontro);
  * Possibilità di cancellarsi da un viaggio prenotato per i Passeggeri;
  * Possibilità di cancellare un viaggio per gli Autisti;
