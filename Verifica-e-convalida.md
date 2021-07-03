@@ -7,5 +7,5 @@ I casi di test sono concentrati sulla classe PrenotazioneService, in particolare
 * Verifica di pagamento andato a buon termine a seguito di una prenotazione conclusa.
 
 **RecensioneService:**
-* Verifica di corretta recensione a seguito di una prenotazione conclusa.
+* Verifica del corretto inserimento della recensione.
 
