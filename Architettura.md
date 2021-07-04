@@ -18,13 +18,13 @@ ________________________________________
 
 
 
-Software Design Pattern che minimizza l’accoppiamento tra la gestione dei dati, la loro presentazione e l’interazione da parte dell’utente. Prevede le seguenti 3 componenti;
+Software Design Pattern che minimizza l’accoppiamento tra la gestione dei dati, la loro presentazione e l’interazione da parte dell’utente. Prevede le seguenti 3 componenti:
 * Model: il componente centrale del Pattern. È la struttura dati dinamica dell'applicazione, indipendente dall'interfaccia utente. Gestisce        direttamente i dati, la logica e le regole dell'applicazione. Il modello è responsabile della gestione dei dati dell'applicazione. Riceve l'input dell'utente dal controller. Comunica con le interfacce e con il database.
 * View: presenta i dati del modello e comunica le azioni dell’utente al controllore. Nel progetto la View è implementata in HTML sfruttando Thymeleaf come template engine per creare dinamicamente le pagine.
 * Controller: accetta l'input e lo converte in comandi per il modello o la vista. Il controller quindi risponde all'input dell'utente ed esegue interazioni sugli oggetti del modello di dati.
 
 ***
-Architettura Client Server
+**Architettura Client Server**
 
 ![q](https://imagizer.imageshack.com/img923/4816/oSDnqb.png)
 
