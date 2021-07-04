@@ -5,4 +5,4 @@
 * **Passeggero**: utente registrato che ha effettuato il login e può eseguire prenotazioni di viaggi, cancellarli, o lasciare un commento su un viaggio concluso;
 * **Autista**: utente registrato che ha effettuato il login e può amministrare viaggi che ha predisposto (cancellare o aggiungerne dei nuovi);
 * **Viaggio**: percorso definito da una partenza e destinazione, circoscritto da una data e fascia oraria, predisposto da Autista e fruibile da Passeggero;
-* **Veicolo**: mezzo di trasporto di categoria B associato a un Autista.
+* **Veicolo**: mezzo di trasporto di categoria B associato ad un Autista.
