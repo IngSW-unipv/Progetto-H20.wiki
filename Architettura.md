@@ -5,7 +5,7 @@ Dal punto di vista progettuale è stata implementata una architettura mista che 
 
 **Architettura a strati**
 
-Il sistema viene suddiviso in strati e ogni strato offre servizi solo al livello superiore e comunica solo con gli strati adiacenti. Gli strati che compongo l’applicazione sono:
+Il sistema viene suddiviso in strati e ogni strato offre servizi solo al livello superiore e comunica solo con gli strati adiacenti. Gli strati che compongono l’applicazione sono:
 * WebSite: interfaccia utente dell’applicazione.
 * Controller: elabora le richieste ricevute dal client chiamando opportunamente le classi del servizio.
 * Service Layer: gestisce tutta la logica del progetto e consiste in classi di servizio.
