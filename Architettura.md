@@ -1,5 +1,5 @@
 **Architettura Software**
-Dal punto di vista progettuale è stata implementata una architettura mista che comprende varie architetture, in particolare si basa su quella a strati, sul Model-View-Controller(MVC) e quella Client-Server.
+Dal punto di vista progettuale è stata implementata una architettura mista che comprende varie architetture, in particolare si basa su quella a strati e sul Model-View-Controller(MVC).
 
 ***
 
@@ -24,11 +24,3 @@ Software Design Pattern che minimizza l’accoppiamento tra la gestione dei dati
 * Controller: accetta l'input e lo converte in comandi per il modello o la vista. Il controller quindi risponde all'input dell'utente ed esegue interazioni sugli oggetti del modello di dati.
 
 ***
-**Architettura Client Server**
-
-![q](https://imagizer.imageshack.com/img923/4816/oSDnqb.png)
-
- 
-Per questa applicazione web si sfrutta l'architettura Client-Server, le comunicazioni tra browser e l'application server avvengono tramite il protocollo HTTP.
-Il web server riceve le richieste dell'utente e le invia all'Application per elaborarle per poi inviare la risposta all'utente.
-Un vantaggio di questa architettura è la possibilità di distribuire il carico su più server.
