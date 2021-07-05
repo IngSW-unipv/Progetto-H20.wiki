@@ -1,71 +1,44 @@
 ### Casi d’uso, formato informale
 
-* **Cs1 - Registrazione Utente**:
-  
-  **Scenario di successo principale:** Utente naviga nella applicazione fino a raggiungere il modulo che si occupa della Registrazione. Utente inserisce i suoi dati anagrafici e una volta confermati può accedere al servizio con le sue credenziali, tramite il modulo di Login. 
- 
-  **Scenari alternativi:**
-Utente può, durante la fase di registrazione, inserire elementi che gli consentirebbero di svolgere attività di Autista.
-Utente può annullare la fase di registrazione in qualunque istante - viene reindirizzato alla schermata immediatamente precedente.
+* **Cs1 - Registrazione Viaggio:**
 
-* **Cs2 - Login Utente:**
+  **Scenario di successo principale:** l'Autista che apre il modulo di Registrazione Viaggio, e dopo aver inserito elementi principali che lo caratterizzano, lo pubblica alla fruizione dei Passeggeri.
 
-  **Scenario di successo principale:** Utente naviga l’applicazione fino a raggiungerne la parte che gestisce il login. Utente inserisce le sue credenziali di accesso e il Sistema li convalida e reindirizza Utente alla sua pagina personale.
+* **Cs2 - Ricerca Viaggio per il Passeggero:**
+
+  **Scenario di successo principale:** il Passeggero autenticato accede alla sezione che gli permette di cercare un Viaggio e, dopo aver inserito i criteri di ricerca nel sistema, seleziona il Viaggio che meglio rispecchia le sue preferenze.
 
   **Scenari alternativi:**
-Se le credenziali inserite non sono autenticate dal sistema, all’Utente viene chiesto di reinserire le credenziali. 
+  * Se non è presente un viaggio che rispetta i criteri di ricerca, al Passeggero vengono mostrati i Viaggi che più vi si avvicinano in termini di percorso e tempistica.
+  * Se non sono presenti viaggi nell’arco temporale selezionato, o il cui percorso si allontana troppo dai criteri inseriti, non viene mostrato nessun Viaggio disponibile al Passeggero.
 
-* **Cs3 - Registrazione Viaggio:**
+* **Cs3 - Prenotazione del Viaggio:**
 
-  **Scenario di successo principale:** Utente apre il modulo di Registrazione Viaggio, e dopo aver inserito elementi principali che lo caratterizzano, lo pubblica alla fruizione dei Passeggeri.
-
-  **Scenari alternativi:**
-  * Se Utente che cerca di accedere al modulo di Registratore di Viaggi non è riconosciuto dal Sistema come abilitato a svolgere attività di Autista, né viene informato dal Sistema. Utente potrà modificare la sua pagina personale, inserendo elementi che lo abiliteranno a svolgere attività di Autista.
-  * Se Autista ha inserito elementi del viaggio che hanno caratteristiche di un viaggio già presente nel Registro di viaggi, Autista viene informato del viaggio già esistente e gli viene chiesto se vuole proseguire con la registrazione o prenotare il  viaggio esistente.
-
-* **Cs4 - Ricerca Viaggio per il Passeggero:**
-
-  **Scenario di successo principale:** il Passeggero autenticato accede alla sezione che gli permette di cercare un viaggio e, dopo aver inserito i criteri di ricerca nel Sistema, seleziona il viaggio che meglio rispecchia le sue preferenze.
+  **Scenario di successo principale:** l'Utente che desidera prenotare un Viaggio lo seleziona dalla schermata dei Viaggi proposti, e dopo aver confermato che i suoi criteri di ricerca sono stati soddisfatti, può procedere alla Prenotazione del Viaggio e una volta confermato il sistema informa l'Autista, e aggiunge al suo storico Viaggi una nuova voce.
 
   **Scenari alternativi:**
-  * Se non è presente un viaggio che rispetta i criteri di ricerca, al Passeggero vengono mostrati i viaggi che più vi si avvicinano in termini di percorso e tempistica.
-  * Se non sono presenti viaggi nell’arco temporale selezionato, o il cui percorso si allontana troppo dai criteri inseriti, né si informa il Passeggero.
+  * Se non sono stati trovati Viaggi che rispettano i criteri selezionati, o se l'Utente cambia idea sui parametri di ricerca, li può modificare senza doversi spostare all’interno dell’applicazione.
+  * l'Utente può visualizzare dettagli relativi all’Autista che propone un certo Viaggio dalla schermata di selezione, senza doversi spostare all’interno della applicazione.
 
-* **Cs5 - Selezionamento del Viaggio:**
+* **Cs4 - Cancellazione del Viaggio:**
 
-  **Scenario di successo principale:** Utente che desidera prenotare un Viaggio lo seleziona dalla schermata dei viaggi proposti, e dopo aver confermato che i suoi criteri di ricerca sono stati soddisfatti, può procedere alla prenotazione del Viaggio.
+  **Scenario di successo principale:** l'Utente che ha nel suo storico un Viaggio non concluso cancella il Viaggio, le relative Prenotazioni vengono annullate.
+(Possibile implementazione degli scenari alternativi: mostrare Viaggi alternativi a quello cancellato).
 
-  **Scenari alternativi:**
-  * Se non sono stati trovati Viaggi che rispettano i criteri selezionati, o se Utente cambia idea sui parametri di ricerca, li può modificare senza doversi spostare all’interno dell’applicazione.
-  * Utente può visualizzare dettagli relativi all’Autista che propone un certo Viaggio dalla schermata di selezione, senza doversi sposare all’interno della applicazione.
-
-* **Cs6 - Prenotazione del Viaggio:**
-
-  **Scenario di successo principale:** Utente autenticato come Passeggero, dopo aver selezionato un Viaggio, procede alla prenotazione. Il Sistema ne informa gli Utenti coinvolti, e aggiunge al loro storico viaggi una nuova voce. 
- 
-
-* **Cs7 - Cancellazione del Viaggio:**
-
-  **Scenario di successo principale:** Utente che ha nel suo storico un Viaggio non concluso cancella il viaggio, dichiarando la motivazione.
-
-  **Scenari alternativi:**
-Caso Autista: Autista che ha cancellato un viaggio lo cancella anche per i Passeggeri che hanno fatto la Prenotazione del viaggio. i Passeggeri vengono notificati della avvenuta cancellazione. 
-(possibile implementazione: mostrare viaggi alternativi a quello cancellato)
-
-
-* **Cs8 - Conclusione Viaggio:** 
+* **Cs5 - Conclusione Viaggio:** 
 
   **Scenario di successo principale:** Arrivato a destinazione, il Passeggero conferma la conclusione del Viaggio e effettua il pagamento nei confronti del Autista. 
 
   **Scenari alternativi:**
-La conclusione del viaggio è avvenuta prima dell’arrivo a destinazione. Il Passeggero e Autista si accordano sull’ammontare e confermano la conclusione del Viaggio; il Passeggero effettua il pagamento nei confronti del Autista;
+* La conclusione del viaggio è avvenuta prima dell’arrivo a destinazione. Il Passeggero e Autista si accordano sull’ammontare e confermano la conclusione del Viaggio; il Passeggero effettua il pagamento nei confronti del Autista;
 
-* **Cs9 - Feedback del Passeggero:**
 
-  **Scenario di successo principale:** un Passeggero che ha concluso un viaggio lascia un commento in proposito per raccontare la sua esperienza; 
+* **Cs6 - Feedback del Passeggero:**
+
+  **Scenario di successo principale:** il Passeggero che ha concluso un viaggio lascia una recensione del Viaggio raccontando la sua esperienza; 
 
 ### Casi d’uso, formato dettagliato
-* **Caso d’uso CS10: utilizzo del servizio**
+* **Caso d’uso CS7: Utilizzo del servizio**
 
   **Portata**: Applicazione CarSharing;
 
@@ -74,92 +47,80 @@ La conclusione del viaggio è avvenuta prima dell’arrivo a destinazione. Il Pa
   **Attore primario:** Utente Passeggero;
 
   **Parti interessate:** 
-    * **Autista**: vuole mettere a disposizione di potenziali Passeggeri un Viaggio per poterne ridurre i costi;
-    * **Passeggero**: vuole potersi spostare agevolmente e in sicurezza a un costo minore di un eventuale servizio di trasporto “personale”;
-    * **Comune**: vuole ridurre quantità di macchine in circolazione e abbassare il costo necessario per poter viaggiare in sicurezza;
+    * **Autista**: vuole mettere a disposizione un Viaggio a dei potenziali Passeggeri per poterne ridurre i costi;
+    * **Passeggero**: vuole potersi spostare agevolmente e in sicurezza ad un costo minore di un eventuale servizio di trasporto “personale”;
+    * **Comune**: vuole ridurre la quantità di macchine in circolazione e abbassare il costo necessario per poter viaggiare in sicurezza;
 
   **Precondizione:** 
-    * Autista e almeno un Passeggero hanno effettuato la registrazione e l’accesso:
-    * Autista ha predisposto almeno un viaggio compatibile con esigenze del Passeggero in termini di percorso data e orario;
-    * Autista è in facoltà di usare il Veicolo e intenzionato a rispettare itinerario preannunciato nel “Viaggio”
+    * l'Autista e almeno un Passeggero hanno effettuato la registrazione e l’accesso:
+    * l'Autista ha predisposto almeno un Viaggio compatibile con le esigenze del Passeggero in termini di percorso, data e orario;
+    * l'Autista è in facoltà di usare il Veicolo ed intenzionato a rispettare l'itinerario preannunciato nel “Viaggio”;
 
   **Garanzia di successo:**
 
-    Il Viaggio si è concluso con successo, il Passeggero e Autista hanno confermato la conclusione, a cui è seguito poco dopo un versamento nel conto di Autista del compenso richiesto da Passeggero, e Passeggero lascia un commento riguardo al Viaggio intrapreso, che viene memorizzato nello storico di utenti coinvolti.
+    Il Viaggio si è concluso con successo, il Passeggero e l'Autista hanno confermato la conclusione, a cui è seguito poco dopo un pagamento all'Autista del compenso concordato, e il Passeggero lascia una Recensione riguardo al Viaggio intrapreso, che viene memorizzato nello storico degli utenti coinvolti.
 
   **Scenario principale di successo:**
 
-      1: Passeggero naviga l’applicazione fino a raggiungere la pagina che gli permette di impostare i criteri per la ricerca di un viaggio;
+      1: Il Passeggero naviga nell’applicazione fino a raggiungere la pagina che gli permette di impostare i criteri per la ricerca di un viaggio;
 
-      2: Passeggero seleziona un Viaggio in base alle sue preferenze, dopo averne visualizzato elementi caratteristici e, eventualmente, anche alcuni principali elementi che caratterizzano l’Autista;
+      2: Il Passeggero seleziona un Viaggio in base alle sue preferenze, dopo averne visualizzato gli elementi caratteristici e, eventualmente, anche alcuni principali elementi che caratterizzano l’Autista;
 
-      3: Passeggero inserisce il suo recapito telefonico o la Mail all’interno del campo che richiede un mezzo di contatto per l’Autista;
+      3: Il Passeggero inserisce il numero di posti di cui intende usufruire e il numero approssimativo di spazio che vuole occupare del bagagliaio;
 
-      4: Passeggero inserisce il numero di posti di cui intende usufruire e il numero approssimativo di spazio che vuole occupare del bagagliaio;
+      4: Il Passeggero conferma la richiesta di prenotazione;
 
-      5: il Passeggero conferma la richiesta di prenotazione;
+      5: L'Autista viene informato della prenotazione e i posti a sedere e volume disponibile vengono detratti;
 
-      6: Autista viene informato della prenotazione e i posti a sedere e volume disponibile vengono detratti;
+      6: L'Autista e il Passeggero si incontrano nel punto specificato come inizio del Viaggio, e Passeggero sale a bordo del veicolo;
 
-      7: Autista e Passeggero si incontrano nel punto specificato come inizio del Viaggio, e Passeggero sale a bordo del veicolo;
+      7: Il Passeggero e l'Autista arrivano a destinazione e confermano la conclusione del viaggio;
 
-      8: Il Passeggero e Autista arrivano a destinazione e confermano la conclusione del viaggio;
+      8: Il Passeggero paga l'Autista il quale conferma il pagamento ricevuto;
 
-      9: Al Passeggero viene richiesto di effettuare il pagamento entro 5 minuti dalla conclusione del viaggio;
-
-      10: Passeggero lascia un Feedback, esprimendo sua opinione personale sulla sua esperienza oggettiva e soggettiva sul viaggio appena concluso.
+      9: Il Passeggero lascia una Recensione, esprimendo una sua opinione personale sulla sua esperienza di viaggio appena concluso.
 
   **Estensioni (Flussi alternativi):**
 
-      3*: Passeggero non ha effettuato l’accesso;
+      5a*: Il Passeggero si cancella dal Viaggio;
 
-      3a: Passeggero viene reindirizzato al modulo dove può effettuare l’accesso;
+      5aa: Il viaggio viene cancellato dalla sua pagina personale;
 
-      3b: Utente esegue l’accesso fornendo le sue credenziali;
+      5ab: L'Autista viene informato e vengono ripristinati i posti e volume di bagagliaio eventualmente occupati;
 
-      3c: Utente torna alla pagina di selezione di Viaggi e seleziona il viaggio desiderato;
-
-      3d: Come 3;
+      5ac: Il Passeggero può continuare a scegliere e prenotare i viaggi;
 
 
-      6a*: Passeggero si cancella dal Viaggio;
-
-      6aa: Passeggero motiva la sua cancellazione e il viaggio viene cancellato dalla sua pagina personale;
-
-      6ab: Autista viene informato e vengono ripristinati i posti e volume di bagagliaio eventualmente occupati;
-
-      6ac: Il Passeggero può continuare a scegliere e prenotare i viaggi;
-
-
-      6b*: Autista cancella il Viaggio;
+      6b*: L'Autista cancella il Viaggio;
       
-      6ba: Autista motiva la cancellazione e il viaggio viene memorizzato sul suo profilo; 
+      6ba: Il viaggio viene memorizzato sul suo profilo come cancellato; 
 
-      6bb: Passeggeri coinvolti nel Viaggio vengono informati dell'avvenuta cancellazione e il Viaggio che hanno prenotato è rimosso dal loro storico viaggi;
+      6bb: I Passeggeri coinvolti nel Viaggio vengono informati dell'avvenuta cancellazione e il Viaggio che hanno prenotato è rimosso dal loro storico viaggi;
       
-      6bc: Utenti possono continuare con la scelta di viaggi alternativi;
+      6bc: Gli Utenti possono continuare con la scelta di viaggi alternativi;
 
 
-      7*: Il Passeggero e Autista non si incontrano;
+      7*: Il Passeggero e l'Autista non si incontrano;
 
-      7a: il Viaggio verrà cancellato automaticamente una volta “scaduto”, se non ha ricevuto conferma di completamento Viaggio da parte di Passeggero e Autista;
+      7a: Il Viaggio verrà cancellato automaticamente una volta “scaduto”, se non ha ricevuto conferma di completamento Viaggio da parte del Passeggero e dell'Autista;
      
-      7b: il Viaggio “scaduto” non verrà messo a carico di Passeggeri coinvolti;
+      7b: Se il Passeggero non si presenta senza aver opportunamente cancellato la sua prenotazione è comunque tenuto a pagare;
 
-      7c: il Passeggero può continuare a scegliere e prenotare viaggi;
+      7ba: Se l'Autista non si presenta al suo viaggio i Passeggeri non sono tenuti a pagare nessun Viaggio;
+
+      7c: Il Passeggero può continuare a scegliere e prenotare viaggi;
 
 
       8*: Il Viaggio è stato concluso anticipatamente;
 
-      8a: Il Passeggero e Autista si accordano su un ammontare per il viaggio che faccia conto della variazione del tragitto;
+      8a: Il Passeggero e l'Autista si accordano su un ammontare per il viaggio che faccia conto della variazione del tragitto;
 
-      8b: il Passeggero e Autista confermano la conclusione del viaggio;
+      8b: Il Passeggero e l'Autista confermano la conclusione del viaggio;
   
-      8c: come 9;
 
   **Requisiti speciali:**
 
-    Utenti devono poter usare il loro Account in modo fruibile anche con il telefono in modo da poter confermare l’avvenuto completamento del viaggio;
+    Gli Utenti devono poter usare il loro Account in modo fruibile anche con il telefono in modo da poter confermare l’avvenuto completamento del viaggio;
 
   **Problemi aperti:**
 
