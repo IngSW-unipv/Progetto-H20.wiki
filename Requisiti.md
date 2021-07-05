@@ -29,7 +29,7 @@ Requisiti del prodotto
 * L’elenco dei viaggi cercati riporterà l’informazione su partenza e destinazione del viaggio e altri elementi importanti per la scelta, come data e ora del viaggio; 
 * saranno visibili al massimo 10 viaggi, che rispettano criteri di ricerca, in un dato momento;
 * La cancellazione del viaggio verrà propagata agli utenti coinvolti entro 5 minuti dall'avvenuta conferma;
-* Il pagamento da parte di passeggeri che dichiarano il loro viaggio come concluso, deve essere effettuato entro 30 minuti;    
+* Il pagamento da parte dei passeggeri deve avvenire entro la conclusione del relativo viaggio;    
 
 Requisiti organizzativi
 * Il Progetto verrà realizzato con il linguaggio Java per il lato backend;
