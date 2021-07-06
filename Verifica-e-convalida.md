@@ -2,7 +2,9 @@ I casi di test sono concentrati su varie classi:
 
 ***
 
-# Classe PrenotazioneService, metodi:
+# Classe PrenotazioneService 
+
+Metodi:
 
 **cancellaPrenotazioneService:**
 * Verifica di corretta cancellazione di una prenotazione.
@@ -17,7 +19,8 @@ I casi di test sono concentrati su varie classi:
 ***
 
 
-# Classe UserServiceTest, metodi:
+# Classe UserServiceTest
+ Metodi:
 
 **testEditUser** 
 * Verifica della corretta modifica dei dati di registrazione degli utenti.
@@ -34,3 +37,11 @@ I casi di test sono concentrati su varie classi:
 **testAddUserRole**
 * Verifica della corretta add di un ruolo.
 
+
+***
+
+# UserProfileServiceTest
+Metodo
+
+**testSetDefaultCar**
+* Verifica del corretto settaggio per la macchina di default per un Autista.
