@@ -1,6 +1,8 @@
 I casi di test sono concentrati su varie classi:
 
-** Classe PrenotazioneService, metodi:**
+***
+
+# Classe PrenotazioneService, metodi:
 
 **cancellaPrenotazioneService:**
 * Verifica di corretta cancellazione di una prenotazione.
@@ -11,7 +13,11 @@ I casi di test sono concentrati su varie classi:
 **recensioneService:**
 * Verifica del corretto inserimento della recensione.
 
-** Classe UserServiceTest, metodi:**
+
+***
+
+
+# Classe UserServiceTest, metodi:
 
 **testEditUser** 
 * Verifica della corretta modifica dei dati di registrazione degli utenti.
