@@ -11,7 +11,7 @@ I casi di test sono concentrati su varie classi:
 **recensioneService:**
 * Verifica del corretto inserimento della recensione.
 
-** Clsse UserServiceTest, metodi:**
+** Classe UserServiceTest, metodi:**
 
 **testEditUser** 
 * Verifica della corretta modifica dei dati di registrazione degli utenti.
@@ -23,8 +23,8 @@ I casi di test sono concentrati su varie classi:
 * Verifica della corretta rimozione di un utente.
 
 **testUserRegister** 
-*Verifica della corretta registrazione utente.
+* Verifica della corretta registrazione utente.
 
 **testAddUserRole**
-*Verifica della corretta add di un ruolo.
+* Verifica della corretta add di un ruolo.
 
