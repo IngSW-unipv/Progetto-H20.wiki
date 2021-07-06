@@ -55,6 +55,6 @@ Metodi:
 * Verifica della coretta prenotazione di un vaggio.
 
 **testDeleteTrip()**
-*Verifica della corretta rimozione di un Viaggio da parte di un Autista.
+* Verifica della corretta rimozione di un Viaggio da parte di un Autista.
 
 
