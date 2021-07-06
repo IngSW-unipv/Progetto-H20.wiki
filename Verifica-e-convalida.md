@@ -1,4 +1,6 @@
-I casi di test sono concentrati sulla classe PrenotazioneService, in particolare ci siamo concentrati sui seguenti metodi:
+I casi di test sono concentrati su varie classi:
+
+**** Classe PrenotazioneService, metodi:****
 
 **CancellaPrenotazioneService:**
 * Verifica di corretta cancellazione di una prenotazione.
