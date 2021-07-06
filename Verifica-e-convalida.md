@@ -6,7 +6,7 @@ I casi di test sono concentrati sulle seguenti classi:
 
 Metodi:
 
-**testDeleteReservation:**
+**testDeleteReservation():**
 * Verifica di corretta cancellazione di una prenotazione.
 
 **testReservationPayment():**
@@ -21,19 +21,19 @@ Metodi:
 # Classe UserServiceTest
  Metodi:
 
-**testEditUser** 
+**testEditUser()** 
 * Verifica della corretta modifica dei dati di registrazione.
 
-**testEditPassword**
+**testEditPassword()**
 * Verifica del corretto cambio password di un utente.
 
-**testRemoveUserRole**
+**testRemoveUserRole()**
 * Verifica della corretta rimozione di un utente.
 
-**testUserRegister** 
+**testUserRegister()** 
 * Verifica della corretta registrazione utente.
 
-**testAddUserRole**
+**testAddUserRole()**
 * Verifica del corretto inserimento di un ruolo.
 
 
@@ -42,7 +42,7 @@ Metodi:
 # UserProfileServiceTest
 Metodo:
 
-**testSetDefaultCar**
+**testSetDefaultCar()**
 * Verifica del corretto settaggio per la macchina di default per un Autista.
 
 
@@ -51,10 +51,10 @@ Metodo:
 # Classe TripServiceTest
 Metodi:
 
-**testBookTrip**
+**testBookTrip()**
 * Verifica della coretta prenotazione di un vaggio.
 
-**testDeleteTrip**
+**testDeleteTrip()**
 *Verifica della corretta rimozione di un Viaggio da parte di un Autista.
 
 
