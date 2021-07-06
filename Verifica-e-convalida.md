@@ -7,7 +7,7 @@ I casi di test sono concentrati sulle seguenti classi:
 Metodi:
 
 **testDeleteReservation():**
-* Verifica di corretta cancellazione di una prenotazione.
+* Verifica della corretta cancellazione di una prenotazione.
 
 **testReservationPayment():**
 * Verifica del pagamento andato a buon termine a seguito di una prenotazione conclusa.
