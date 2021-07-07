@@ -28,7 +28,7 @@ Metodi:
 * Verifica del corretto cambio password di un utente.
 
 **testRemoveUserRole()**
-* Verifica della corretta rimozione di un utente.
+* Verifica della corretta rimozione di un ruolo di un utente.
 
 **testUserRegister()** 
 * Verifica della corretta registrazione utente.
